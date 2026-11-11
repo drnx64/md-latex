@@ -2,6 +2,14 @@
 
 ---
 
+## [ v0.0.6 ]
+
+**⬩ whats new**
+
+- render blockquote quote mark in google sans, scoped to the icon only
+
+---
+
 ## [ v0.0.5 ]
 
 **⬩ whats new**
