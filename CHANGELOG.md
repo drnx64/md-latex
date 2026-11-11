@@ -2,6 +2,14 @@
 
 ---
 
+## [ v0.0.4 ]
+
+**⬩ whats new**
+
+- add state-change motion transitions across the app
+
+---
+
 ## [ v0.0.3 ]
 
 **⬩ whats new**
