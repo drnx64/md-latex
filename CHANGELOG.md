@@ -2,6 +2,14 @@
 
 ---
 
+## [ v0.0.5 ]
+
+**⬩ whats new**
+
+- add blockquote quote mark, local pdf export, and an in-app confirm modal
+
+---
+
 ## [ v0.0.4 ]
 
 **⬩ whats new**
