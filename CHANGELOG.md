@@ -2,6 +2,14 @@
 
 ---
 
+## [ v0.0.3 ]
+
+**⬩ whats new**
+
+- add document tabs and hide the remaining preview scrollbars
+
+---
+
 ## [ v0.0.2 ]
 
 **⬩ whats new**
