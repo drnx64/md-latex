@@ -2,6 +2,14 @@
 
 ---
 
+## [ v0.0.11 ]
+
+**⬩ whats new**
+
+- add paper size options (a4, letter, folio, legal) for pdf export
+
+---
+
 ## [ v0.0.10 ]
 
 **⬩ whats new**
