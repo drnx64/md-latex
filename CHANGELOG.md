@@ -2,6 +2,14 @@
 
 ---
 
+## [ v0.0.8 ]
+
+**⬩ whats new**
+
+- make pdf tables and code fit the page: paper matches a4 inner width, cells wrap content
+
+---
+
 ## [ v0.0.7 ]
 
 **⬩ whats new**
