@@ -2,6 +2,14 @@
 
 ---
 
+## [ v0.0.10 ]
+
+**⬩ whats new**
+
+- vendor marked, dompurify, katex, and prism locally for full offline use
+
+---
+
 ## [ v0.0.9 ]
 
 **⬩ whats new**
