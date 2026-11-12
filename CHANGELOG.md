@@ -2,6 +2,14 @@
 
 ---
 
+## [ v0.0.12 ]
+
+**⬩ whats new**
+
+- add find and replace panel with match navigation and case toggle
+
+---
+
 ## [ v0.0.11 ]
 
 **⬩ whats new**
