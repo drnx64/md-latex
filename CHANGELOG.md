@@ -2,6 +2,14 @@
 
 ---
 
+## [ v0.0.9 ]
+
+**⬩ whats new**
+
+- fix pdf tables: shrink unbreakable cell content so tables always fit the page
+
+---
+
 ## [ v0.0.8 ]
 
 **⬩ whats new**
