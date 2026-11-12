@@ -2,6 +2,14 @@
 
 ---
 
+## [ v0.0.7 ]
+
+**⬩ whats new**
+
+- fix blank pdf export: html2canvas returns zero height for absolute capture targets
+
+---
+
 ## [ v0.0.6 ]
 
 **⬩ whats new**
