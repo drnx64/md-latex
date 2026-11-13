@@ -2,6 +2,14 @@
 
 ---
 
+## [ v0.1.1 ]
+
+**⬩ whats new**
+
+- auto-align equations, heading-derived tab titles, and tab strip scrolling
+
+---
+
 ## [ v0.1.0 ]
 
 **⬩ whats new**
