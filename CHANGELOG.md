@@ -2,6 +2,14 @@
 
 ---
 
+## [ v0.1.0 ]
+
+**⬩ whats new**
+
+- replace raster pdf export with native print engine and add editable-omml docx export
+
+---
+
 ## [ v0.0.12 ]
 
 **⬩ whats new**
