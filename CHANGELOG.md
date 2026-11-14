@@ -2,6 +2,14 @@
 
 ---
 
+## [ v0.1.2 ]
+
+**⬩ bug fixes**
+
+- modal focus races, find offsets, drop guards, and print fixes
+
+---
+
 ## [ v0.1.1 ]
 
 **⬩ whats new**
