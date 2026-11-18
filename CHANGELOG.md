@@ -2,6 +2,14 @@
 
 ---
 
+## [ v0.1.2f ]
+
+**⬩ bug fixes**
+
+- make word open the .docx export again
+
+---
+
 ## [ v0.1.2a ]
 
 ---
