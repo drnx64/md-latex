@@ -2,6 +2,14 @@
 
 ---
 
+## [ v0.1.3 ]
+
+**⬩ whats new**
+
+- add html-to-markdown importer
+
+---
+
 ## [ v0.1.2f ]
 
 **⬩ bug fixes**
