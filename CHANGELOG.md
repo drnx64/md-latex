@@ -2,6 +2,14 @@
 
 ---
 
+## [ v0.1.4 ]
+
+**⬩ whats new**
+
+- rebrand to mark+ and rebuild header, tabs, find, and imports
+
+---
+
 ## [ v0.1.3 ]
 
 **⬩ whats new**
