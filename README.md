@@ -1,5 +1,7 @@
 # Mark⁺ — Markdown and LaTeX Editor
 
+![Mark+ banner: the Mark+ title card, a live Markdown and LaTeX editor split view, export options, and a rendered preview](./docs/mark-plus-banner.png)
+
 **Mark plus** (written Mark⁺) is a browser-based writing tool that renders Markdown and LaTeX side by side: type on the left, read the typeset result on the right. It solves the usual friction of writing technical notes — no build step, no server, no account, and no export pipeline that turns equations into images. The repository stays **`md-latex`**.
 
 ## Preview
